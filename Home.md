@@ -1,6 +1,6 @@
 Welcome to the gambas3-compile-and-install wiki!
 
-What it does.
+[[What-It-Does.md]]
 
 How it works.
 
